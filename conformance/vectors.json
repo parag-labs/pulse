@@ -1,0 +1,79 @@
+{
+  "_comment": "Pulse cross-language conformance vectors. See conformance/README.md.",
+  "arrivals": [
+    2,
+    3,
+    1,
+    1,
+    5,
+    4,
+    6,
+    6,
+    7
+  ],
+  "delivered_per_arrival": [
+    [],
+    [],
+    [
+      1,
+      2,
+      3
+    ],
+    [],
+    [],
+    [
+      4,
+      5
+    ],
+    [
+      6
+    ],
+    [],
+    [
+      7
+    ]
+  ],
+  "unread_ops": [
+    {
+      "op": "mark_read",
+      "user": "alice",
+      "channel": "general",
+      "seq": 7
+    },
+    {
+      "op": "mark_read",
+      "user": "bob",
+      "channel": "general",
+      "seq": 3
+    },
+    {
+      "op": "query",
+      "user": "alice",
+      "channel": "general",
+      "head": 10
+    },
+    {
+      "op": "query",
+      "user": "bob",
+      "channel": "general",
+      "head": 10
+    },
+    {
+      "op": "mark_read",
+      "user": "bob",
+      "channel": "general",
+      "seq": 2
+    },
+    {
+      "op": "query",
+      "user": "bob",
+      "channel": "general",
+      "head": 10
+    }
+  ],
+  "unread_results": [
+    3,
+    7,
+    7
+  ]
+}
